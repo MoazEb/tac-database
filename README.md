@@ -57,12 +57,12 @@ Open `tac_full.xlsx` and search for a TAC number or device model in the `ALL` sh
 
 ## Coverage
 
-- ✅ **Total TAC entries:** 275,862
+- ✅ **Total TAC entries:** 275,846
 - ✅ **Brands covered:** 11,000+ (Xiaomi, Samsung, Apple, Huawei, and more)
 - ✅ **Release years:** 1990 – 2026
 - ✅ **Formats:** CSV and XLSX (`ALL`, `Common`, `Not_Common`)
 - ✅ **Latest update:** October 2026 — 16,829 more TACs added, primarily from the Optus V36 public TAC list, covering Samsung, Apple, OPPO, Quectel, Itel, Infinix, Tecno, Nokia, and more (20,862 new TACs this month)
-- ✅ **License clean-up:** all ~21.7k legacy rows previously sourced from the Osmocom TAC database were re-sourced to keep the dataset fully MIT — device names now come from the Optus TAC Checker public list and the [mulliner.org public research TAC database](https://www.mulliner.org/tacdb/) (original upstream of most of those rows, including its BABT files). Two junk/test entries were removed. 16 remaining legacy entries are single factual TAC→device identities (e.g. Samsung SM-G925F) that have no public upstream file; they are stated as facts and not copied from Osmocom's database text.
+- ✅ **License clean-up:** the dataset contains **zero Osmocom-derived data**. All ~21.7k legacy rows previously sourced from the Osmocom TAC database were re-sourced to keep it fully MIT — device names now come from the Optus TAC Checker public list and the [mulliner.org public research TAC database](https://www.mulliner.org/tacdb/) (original upstream of most of those rows, including its BABT type-approval files). 18 legacy entries were removed entirely: 2 junk/test TACs and 16 one-off community-reported TACs (e.g. Samsung SM-G925F, Huawei ALE-L21) that have no public upstream source other than Osmocom.
 
 ---
 
