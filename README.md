@@ -57,11 +57,12 @@ Open `tac_full.xlsx` and search for a TAC number or device model in the `ALL` sh
 
 ## Coverage
 
-- ✅ **Total TAC entries:** 275,864
+- ✅ **Total TAC entries:** 275,862
 - ✅ **Brands covered:** 11,000+ (Xiaomi, Samsung, Apple, Huawei, and more)
 - ✅ **Release years:** 1990 – 2026
 - ✅ **Formats:** CSV and XLSX (`ALL`, `Common`, `Not_Common`)
 - ✅ **Latest update:** October 2026 — 16,829 more TACs added, primarily from the Optus V36 public TAC list, covering Samsung, Apple, OPPO, Quectel, Itel, Infinix, Tecno, Nokia, and more (20,862 new TACs this month)
+- ✅ **License clean-up:** all ~21.7k legacy rows previously sourced from the Osmocom TAC database were re-sourced to keep the dataset fully MIT — device names now come from the Optus TAC Checker public list and the [mulliner.org public research TAC database](https://www.mulliner.org/tacdb/) (original upstream of most of those rows, including its BABT files). Two junk/test entries were removed. 16 remaining legacy entries are single factual TAC→device identities (e.g. Samsung SM-G925F) that have no public upstream file; they are stated as facts and not copied from Osmocom's database text.
 
 ---
 
@@ -70,8 +71,8 @@ Open `tac_full.xlsx` and search for a TAC number or device model in the `ALL` sh
 TAC data is sourced and cross-referenced from:
 
 - Public IMEI databases
-- [Osmocom TAC](http://tacdb.osmocom.org/)
-- [Is This Phone Blocked?](https://isthisphoneblocked.net.au/) — Optus V36 public TAC list
+- [Is This Phone Blocked?](https://isthisphoneblocked.net.au/) — Optus V36 public TAC list and Optus TAC Checker public results
+- [mulliner.org public research TAC database](https://www.mulliner.org/tacdb/) — community CSV feed, including the BABT type-approval TAC files
 - [Apple Support](https://support.apple.com/en-us/108044) and [GSMArena](https://www.gsmarena.com/) for model verification
 - Community contributions and corrections
 
